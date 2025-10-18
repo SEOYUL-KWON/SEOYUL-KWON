@@ -1,4 +1,4 @@
-## Hi there 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=C30000&center=true&width=435&lines=KYUNG+HEE+UNIV.+Applied+physics.)](https://git.io/typing-svg)
 
 <!--
 **SEOYUL-KWON/SEOYUL-KWON** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
